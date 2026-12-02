@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated outputs
+*.db
+code_log.txt
+etl_project_log.txt
+exchange_rate.csv
+load_to.csv
+Countries_by_GDP.csv
+
+#Data
+data/
